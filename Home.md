@@ -1,6 +1,10 @@
 ### Graphics Term Project Team G - 장재혁, 심우석, 조병근, 이민서
 # Red Light, Green Light!!
+
 ### Youtube - https://www.youtube.com/watch?v=leVCNvBxHCw
+### Presentation - [Final_TeamG 장재혁, 심우석, 이민서, 조병근.pdf](https://github.com/dntjr41/Algorithm_TermP/files/7539471/Final_TeamG.pdf)
+### Code - https://github.com/dntjr41/Graphics_termProject/tree/main/Graphics_termProject
+
 ***
 
 1. Contents
@@ -67,6 +71,45 @@ Before the tagger look back, the player can move to front or anywhere. But the p
 ***
 # 3. Technology details
 ### Skybox - Cube
+![skybox](https://user-images.githubusercontent.com/67234937/141804654-a61bcdb7-fdc9-4110-9390-44ab7aa81166.PNG)
+
+### Model - Background
+![background](https://user-images.githubusercontent.com/67234937/141804679-8606f645-9bc6-4be9-9833-a8b8f334a6cf.PNG)
+
+### Light source
+![light source](https://user-images.githubusercontent.com/67234937/141804698-6d332bfe-2d24-4c43-bb1f-8205ea7354ed.PNG)
+
+### Model
+![model](https://user-images.githubusercontent.com/67234937/141804821-e500348b-5084-4a5c-8934-c1481fa09696.PNG)
+
+### Animation Model
+![animation model](https://user-images.githubusercontent.com/67234937/141804830-fb6214e4-75a4-4ba8-8a89-12d1ee852bde.PNG)
+
+### Animation Model Mixer
+![animation model mixer](https://user-images.githubusercontent.com/67234937/141804833-eca79fef-230b-4ead-99f4-62e2fe530b42.PNG)
+
+### Keyboard
+![keyboard](https://user-images.githubusercontent.com/67234937/141804868-ac9ff2dd-89ff-4661-aa6b-7c68b4599f27.PNG)
+![keyboard2](https://user-images.githubusercontent.com/67234937/141804870-ddd368c7-a8c5-482b-9ab4-6b9042ff00e1.PNG)
+
+### Timer
+![timer](https://user-images.githubusercontent.com/67234937/141804930-af7b7654-850d-45c9-89db-6477b87ba4f7.PNG)
+
+### Audio
+![audio](https://user-images.githubusercontent.com/67234937/141804936-04072959-2238-4466-a620-5c7179bb61ba.PNG)
+* Normal Mode - https://user-images.githubusercontent.com/67234937/141805760-50bd9fcf-7743-4572-9ac6-1fcad09298b3.mp4
+* Hard Mode - https://user-images.githubusercontent.com/67234937/141805777-91769196-44a7-4295-99c4-b4cc973ae4d2.mp4
+
+### 3D Text
+![3d text](https://user-images.githubusercontent.com/67234937/141805844-899c2671-7274-4c12-9232-7e528c1b8a2d.PNG)
+![3d text2](https://user-images.githubusercontent.com/67234937/141805847-579de6ce-0e96-43a4-8d7e-56f21e8c6a16.PNG)
+![3d text3](https://user-images.githubusercontent.com/67234937/141805852-214e012f-1e5b-43f4-a1d3-f3042b93edb4.PNG)
+
+### Obstacle - No move squid
+![obstacle big](https://user-images.githubusercontent.com/67234937/141804983-4598e937-35a7-48a8-8b26-9d146e51e523.PNG)
+
+### Obstacle - Move squid
+![obstacle small](https://user-images.githubusercontent.com/67234937/141804976-e6f16fae-3849-4167-b475-bd0795c9b9ec.PNG)
 
 ***
 # Demo Page
