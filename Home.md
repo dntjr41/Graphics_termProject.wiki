@@ -69,16 +69,35 @@ Before the tagger look back, the player can move to front or anywhere. But the p
 ### Skybox - Cube
 
 ***
+# Demo Page
+### If you want to listen to the sound effects in the game, <br>please click the link.
+* Win <br>
+https://user-images.githubusercontent.com/67234937/141728386-741fa6a6-d8f4-4e45-92af-b7021ff27f2a.mp4 <br>
+![win gif](https://user-images.githubusercontent.com/67234937/141728824-021f70bb-4b77-41d4-b7ac-54f1c9c86bc5.gif)
+
+* Caught by tagger <br>
+https://user-images.githubusercontent.com/67234937/141728389-c487cab8-93d7-4e05-ad35-5145e6380591.mp4 <br>
+![caught by tagger gif](https://user-images.githubusercontent.com/67234937/141728830-a979893a-3540-495e-9bf4-e254d85e256e.gif)
+
+* Obstacle Collision <br>
+https://user-images.githubusercontent.com/67234937/141728395-43120901-2306-4cb5-930d-9b30b65d7ef1.mp4 <br>
+![obstacle collision gif](https://user-images.githubusercontent.com/67234937/141728827-f5924b7b-8c36-4a29-98bb-98675769f119.gif)
+
+* Hard Mode <br>
+https://user-images.githubusercontent.com/67234937/141728398-e56b8d30-eb1a-48b6-8594-39c1084307a6.mp4 <br>
+![hard mode gif](https://user-images.githubusercontent.com/67234937/141728835-6c6e99f5-b782-4ec6-8a3d-0b6796d69016.gif)
+
+***
 # 4. Member Roles
-* 장재혁 201533667 - jjwjjw215@gmail.com
-* Camera Rotation, Event Handler(Keyboard), Animation model Insertion
+* 장재혁 201533667 - jjwjjw215@gmail.com <br>
+Camera Rotation, Event Handler(Keyboard), Animation model Insertion
 
-* 심우석 201636417 - qkqh8639@gmail.com
-* Skybox + landscape, Set light source, Sound effect, obstacle animation
+* 심우석 201636417 - qkqh8639@gmail.com <br>
+Skybox + landscape, Set light source, Sound effect, obstacle animation
 
-* 이민서 201835486 - lmslmsms0616@gmail.com
-* obstacle collision, Event Handler, Animation
+* 이민서 201835486 - lmslmsms0616@gmail.com <br>
+obstacle collision, Event Handler, Animation
 
-* 조병근 201835228 - jbg0528@gmail.com
-* Make movement restricted area, Event Handler, Animation
+* 조병근 201835228 - jbg0528@gmail.com <br>
+Make movement restricted area, Event Handler, Animation
 
